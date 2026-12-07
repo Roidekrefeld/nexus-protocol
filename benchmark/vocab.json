@@ -1,0 +1,18 @@
+[
+  {"key": "CTX", "meaning": "context", "is_key": true},
+  {"key": "GOAL", "meaning": "objective", "is_key": true},
+  {"key": "OBJ", "meaning": "objective", "is_key": true},
+  {"key": "DO", "meaning": "action to perform", "is_key": true},
+  {"key": "CHECK", "meaning": "verify", "is_key": true},
+  {"key": "CHK", "meaning": "verify", "is_key": true},
+  {"key": "WHY", "meaning": "find the cause", "is_key": true},
+  {"key": "FIX", "meaning": "propose a solution", "is_key": true},
+  {"key": "OUT", "meaning": "output format", "is_key": true},
+  {"key": "NOTE", "meaning": "constraint", "is_key": true},
+  {"key": "ERR", "meaning": "error message", "is_key": true},
+  {"key": "->", "meaning": "then", "is_key": false},
+  {"key": "→", "meaning": "then", "is_key": false},
+  {"key": "∴", "meaning": "therefore", "is_key": false},
+  {"key": "!", "meaning": "critical", "is_key": false},
+  {"key": "?", "meaning": "unknown", "is_key": false}
+]
